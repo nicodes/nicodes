@@ -1,4 +1,4 @@
-# Hey, I’m Nico 👋
+# Hi! I’m Nico 👋
 
 I’m an indie dev building dev tools, full stack apps, and games
 
