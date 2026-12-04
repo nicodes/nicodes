@@ -1,5 +1,3 @@
-# Hi! I’m Nico 👋
-
-Building dev tools, full stack apps, and games
+## Hi! I’m Nico 👋
 
 [Portfolio](https://www.ni.codes/) · [Avior Studio](https://github.com/aviorstudio)
